@@ -1,0 +1,15 @@
+- name: Update apt cache
+  apt:
+    update_cache: yes
+- name: Upgrade pacnages
+  apt:
+    upgrade: dist
+- name: Install basic utilities
+  apt:
+    name:
+      - curl
+      - git
+      - unzip
+      - ufw
+      - fail2ban
+    state: present
